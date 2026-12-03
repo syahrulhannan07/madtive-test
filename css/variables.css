@@ -1,0 +1,58 @@
+:root {
+  /* Tokopedia Unify / Nest Color Tokens */
+  --tokped-green: #00aa5b;
+  --tokped-green-dark: #00924e;
+  --tokped-green-soft: #ecfff4;
+  --tokped-text: #212121;
+  --tokped-muted: #6d7588;
+  --tokped-subtle: #8d96aa;
+  --tokped-border: #e5e7e9;
+  --tokped-input-border: #bfc9d9;
+  --tokped-bg-muted: #f0f3f7;
+  --tokped-red: #f94d63;
+  --tokped-yellow: #ffc400;
+}
+
+body {
+  font-family: 'Open Sauce One', 'Nunito Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  color: var(--tokped-text);
+  background-color: #ffffff;
+  font-size: 14px;
+  line-height: 1.43;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.btn-tokped-outline {
+  border: 1px solid var(--tokped-green);
+  color: var(--tokped-green);
+  background-color: #ffffff;
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 16px;
+  border-radius: 8px;
+  padding: 7px 16px;
+}
+
+.btn-tokped-outline:hover {
+  background-color: var(--tokped-green-soft);
+  color: var(--tokped-green-dark);
+  border-color: var(--tokped-green-dark);
+}
+
+.btn-tokped-solid {
+  background-color: var(--tokped-green);
+  border: 1px solid var(--tokped-green);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 16px;
+  border-radius: 8px;
+  padding: 7px 16px;
+}
+
+.btn-tokped-solid:hover {
+  background-color: var(--tokped-green-dark);
+  border-color: var(--tokped-green-dark);
+  color: #ffffff;
+}

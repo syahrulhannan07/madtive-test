@@ -1,0 +1,164 @@
+/* Top Utility Bar */
+.top-utility-bar {
+  background-color: var(--tokped-bg-muted);
+  border-bottom: 1px solid #e6e9ee;
+  font-size: 12px;
+  line-height: 16px;
+  color: var(--tokped-muted);
+}
+
+.utility-app-link,
+.utility-nav-links a {
+  color: var(--tokped-muted);
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.utility-app-link:hover,
+.utility-nav-links a:hover {
+  color: var(--tokped-green);
+}
+
+/* Main Sticky Header */
+.main-header {
+  border-bottom: 1px solid var(--tokped-border);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+  z-index: 1020;
+}
+
+.brand-logo {
+  display: inline-flex;
+  align-items: center;
+  line-height: 1;
+}
+
+.brand-logo-img {
+  height: 32px;
+  width: auto;
+  display: block;
+  object-fit: contain;
+}
+
+@media (max-width: 575.98px) {
+  .brand-logo-img {
+    height: 26px;
+  }
+}
+
+.btn-kategori {
+  color: var(--tokped-text);
+  font-size: 14px;
+  font-weight: 500;
+  border: none;
+  background: transparent;
+  padding: 6px 10px;
+  border-radius: 8px;
+}
+
+.btn-kategori:hover,
+.btn-kategori:focus {
+  background-color: var(--tokped-bg-muted);
+  color: var(--tokped-green);
+}
+
+.btn-kategori::after {
+  display: none;
+}
+
+/* Search Input */
+.search-input-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.search-icon {
+  position: absolute;
+  left: 12px;
+  color: var(--tokped-subtle);
+  font-size: 14px;
+  pointer-events: none;
+}
+
+.search-input {
+  height: 40px;
+  padding-left: 36px;
+  padding-right: 34px;
+  border: 1px solid var(--tokped-input-border);
+  border-radius: 8px;
+  font-size: 14px;
+  color: var(--tokped-text);
+}
+
+.search-input::placeholder {
+  color: var(--tokped-subtle);
+}
+
+.search-input:focus {
+  border-color: var(--tokped-green);
+  box-shadow: 0 0 0 2px rgba(0, 170, 91, 0.15);
+}
+
+.btn-clear-search {
+  position: absolute;
+  right: 10px;
+  border: none;
+  background: transparent;
+  color: #9fa6b0;
+  padding: 0;
+  line-height: 1;
+}
+
+.btn-clear-search:hover {
+  color: var(--tokped-text);
+}
+
+.btn-cart {
+  color: #525a6a;
+  padding: 6px 10px;
+  border-radius: 8px;
+}
+
+.btn-cart:hover {
+  background-color: var(--tokped-bg-muted);
+  color: var(--tokped-green);
+}
+
+.btn-cart .cart-icon {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+}
+
+.cart-badge {
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  font-size: 10px;
+  padding: 2px 5px;
+}
+
+.header-divider {
+  width: 1px;
+  height: 24px;
+  background-color: var(--tokped-border);
+}
+
+.location-bar {
+  font-size: 12px;
+  color: var(--tokped-muted);
+  cursor: pointer;
+  padding-top: 15px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.location-bar strong {
+  color: var(--tokped-text);
+}
+
+.mobile-category-select {
+  font-size: 12px;
+  border-radius: 6px;
+  max-width: 170px;
+}
