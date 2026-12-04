@@ -12,8 +12,22 @@
     components.renderModals(document.getElementById('app-modals'));
   }
 
+  function initHeroCarousel() {
+    const heroCarousel = document.getElementById('heroCarousel');
+    if (!heroCarousel || typeof bootstrap === 'undefined') return;
+
+    const carousel = bootstrap.Carousel.getOrCreateInstance(heroCarousel, {
+      interval: 4500,
+      ride: 'carousel',
+      pause: 'hover',
+      touch: true,
+    });
+    carousel.cycle();
+  }
+
   function cacheElements() {
     els = {
+      appNavbar: document.getElementById('app-navbar'),
       productSections: document.getElementById('product-sections'),
       loadingSkeleton: document.getElementById('loadingSkeleton'),
       feedbackState: document.getElementById('feedbackState'),
@@ -298,6 +312,7 @@
 
     window.addEventListener('scroll', () => {
       els.scrollTopBtn.classList.toggle('visible', window.scrollY > 240);
+      els.appNavbar.classList.toggle('is-scrolled', window.scrollY > 0);
     });
 
     els.scrollTopBtn.addEventListener('click', () => {
@@ -322,6 +337,7 @@
   document.addEventListener('DOMContentLoaded', () => {
     mountLayout();
     cacheElements();
+    initHeroCarousel();
     bindEvents();
     loadProducts();
   });

@@ -22,7 +22,7 @@
       </div>
 
       <!-- Main Sticky Header -->
-      <header class="main-header sticky-top bg-white">
+      <header class="main-header bg-white">
         <div class="container-xl py-2">
           <div class="d-flex align-items-center gap-3">
             <a href="#" class="brand-logo text-decoration-none flex-shrink-0" id="brandHomeLink" aria-label="Tokopedia">
@@ -77,9 +77,7 @@
               <button type="button" class="btn btn-tokped-outline" data-bs-toggle="modal" data-bs-target="#authModal">
                 Masuk
               </button>
-              <button type="button" class="btn btn-tokped-solid" data-bs-toggle="modal" data-bs-target="#authModal">
-                Daftar
-              </button>
+              <a href="#" class="btn btn-tokped-solid">Daftar</a>
             </div>
           </div>
 

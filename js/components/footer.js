@@ -54,21 +54,27 @@
             <div class="col-md-3">
               <h4 class="footer-heading">Keamanan &amp; Privasi</h4>
               <div class="d-flex flex-column align-items-start gap-2 mb-4 security-badges-list">
-                <img
-                  src="assets/images/footer/pcidss-compliant.jpg"
-                  alt="PCI DSS Compliant Assessed by ControlCase"
-                  class="security-badge-img security-badge-pci"
-                />
-                <img
-                  src="assets/images/footer/bsi-information.png"
-                  alt="BSI ISO/IEC 27001 Information Security Management Certified"
-                  class="security-badge-img security-badge-bsi"
-                />
-                <img
-                  src="assets/images/footer/bsi-privacy-information.png"
-                  alt="BSI ISO/IEC 27701 Privacy Information Management Certified"
-                  class="security-badge-img security-badge-bsi"
-                />
+                <a href="https://seal.controlcase.com/index.php?page=showCert&cId=3968489199" class="security-badge-link" aria-label="PCI DSS Compliant">
+                  <img
+                    src="assets/images/footer/pcidss-compliant.jpg"
+                    alt="PCI DSS Compliant Assessed by ControlCase"
+                    class="security-badge-img security-badge-pci"
+                  />
+                </a>
+                <a href="https://www.bsigroup.com/en-GB/products-and-services/assessment-and-certification/validation-and-verification/client-directory-profile/PT_TOK-0047786234-000/" class="security-badge-link" aria-label="BSI Information Security Management">
+                  <img
+                    src="assets/images/footer/bsi-information.png"
+                    alt="BSI ISO/IEC 27001 Information Security Management Certified"
+                    class="security-badge-img security-badge-bsi"
+                  />
+                </a>
+                <a href="https://www.bsigroup.com/en-GB/products-and-services/assessment-and-certification/validation-and-verification/client-directory-profile/PT_TOK-0047786234-000/" class="security-badge-link" aria-label="BSI Privacy Information Management">
+                  <img
+                    src="assets/images/footer/bsi-privacy-information.png"
+                    alt="BSI ISO/IEC 27701 Privacy Information Management Certified"
+                    class="security-badge-img security-badge-bsi"
+                  />
+                </a>
               </div>
 
               <h4 class="footer-heading">Ikuti Kami</h4>
@@ -111,19 +117,19 @@
                   </div>
                   <div class="app-store-list">
                     <div class="app-store-item">
-                      <div class="app-store-badge">
+                      <a href="https://play.google.com/store/apps/details?id=com.tokopedia.tkpd&hl=en" class="app-store-badge d-block" aria-label="Unduh di Play Store">
                         <img src="assets/icons/playstore.png" alt="Play Store" class="img-fluid" />
-                      </div>
+                      </a>
                     </div>
                     <div class="app-store-item">
-                      <div class="app-store-badge">
+                      <a href="https://apps.apple.com/id/app/tokopedia/id1001394201" class="app-store-badge d-block" aria-label="Unduh di App Store">
                         <img src="assets/icons/appstore.png" alt="App Store" class="img-fluid" />
-                      </div>
+                      </a>
                     </div>
                     <div class="app-store-item">
-                      <div class="app-store-badge">
+                      <a href="https://appgallery.huawei.com/?spm=a2o4j.home.footer_top.18.12d753e0W5cFUF#/app/C100598349" class="app-store-badge d-block" aria-label="Unduh di Huawei AppGallery">
                         <img src="assets/icons/huawei.png" alt="Huawei AppGallery" class="img-fluid" />
-                      </div>
+                      </a>
                     </div>
                   </div>
                 </div>

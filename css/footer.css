@@ -81,6 +81,12 @@
   color: var(--tokped-green);
 }
 
+.security-badge-link {
+  display: inline-block;
+  line-height: 0;
+  text-decoration: none;
+}
+
 .security-badge-img {
   display: block;
   height: auto;

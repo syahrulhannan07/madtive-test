@@ -11,12 +11,49 @@
               <i class="bi bi-chevron-down small"></i>
             </div>
       <section class="hero-banner-section mt-3" id="hero-banner">
-        <div class="hero-banner overflow-hidden">
-          <img
-            src="assets/images/banner.jpg"
-            alt="Yuk, belanja di Tokopedia - Cek barang dari beragam kategori"
-            class="hero-banner-img"
-          />
+        <div
+          id="heroCarousel"
+          class="carousel slide hero-banner"
+          data-bs-ride="carousel"
+          data-bs-interval="4500"
+          data-bs-touch="true"
+        >
+          <div class="carousel-indicators">
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Banner 1"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Banner 2"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Banner 3"></button>
+          </div>
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img
+                src="assets/images/banner.jpg"
+                alt="Yuk, belanja di Tokopedia - Cek barang dari beragam kategori"
+                class="hero-banner-img"
+              />
+            </div>
+            <div class="carousel-item">
+              <img
+                src="assets/images/banner2.jpg"
+                alt="Promo Guncang 12.12 JKT48 - War Traktiran, dapat voucher Rp100 ribu"
+                class="hero-banner-img"
+              />
+            </div>
+            <div class="carousel-item">
+              <img
+                src="assets/images/banner3.jpg"
+                alt="Malas belanja ke mal? Coba Official Store, jaminan pasti ori"
+                class="hero-banner-img"
+              />
+            </div>
+          </div>
+          <button class="carousel-control-prev hero-carousel-arrow" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+            <i class="bi bi-chevron-left" aria-hidden="true"></i>
+            <span class="visually-hidden">Banner sebelumnya</span>
+          </button>
+          <button class="carousel-control-next hero-carousel-arrow" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+            <i class="bi bi-chevron-right" aria-hidden="true"></i>
+            <span class="visually-hidden">Banner berikutnya</span>
+          </button>
         </div>
       </section>
 

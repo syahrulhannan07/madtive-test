@@ -1,3 +1,16 @@
+/* Sticky Navbar Wrapper */
+#app-navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1020;
+  background-color: #ffffff;
+  transition: box-shadow 0.2s ease;
+}
+
+#app-navbar.is-scrolled {
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+}
+
 /* Top Utility Bar */
 .top-utility-bar {
   background-color: var(--tokped-bg-muted);
@@ -66,10 +79,15 @@
 }
 
 /* Search Input */
+.search-form {
+  min-width: 0;
+}
+
 .search-input-wrap {
   position: relative;
   display: flex;
   align-items: center;
+  min-width: 0;
 }
 
 .search-icon {
@@ -82,6 +100,7 @@
 
 .search-input {
   height: 40px;
+  min-width: 0;
   padding-left: 36px;
   padding-right: 34px;
   border: 1px solid var(--tokped-input-border);
